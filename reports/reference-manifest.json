@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 195546,
+    "blocks_before_exceptions": 195846,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 212,
     "important_conservatively_lowered": 5,
-    "input": 195814,
+    "input": 196114,
     "omitted": 766,
-    "output": 194837
+    "output": 195137
   },
   "artifacts": {
-    "geoip.dat": "8ff505c2f19678e8863f470dc2ba710c53c58ed70755ab5940861de99dfe4721",
-    "geosite.dat": "626bd4d035ddf280dbb94753245db2335fa33ce479ebe15c98f388c845c7374e"
+    "geoip.dat": "2663a52f9e4665908c3f7b6e0a74540231f2669bd75da7de517d0c83a251281e",
+    "geosite.dat": "cf6533790eae8cb0dafe20de042be477eaf98139bed0ac3b9c521ff6c54a6289"
   },
   "asn_records": {
     "401518": 2,
@@ -20,15 +20,15 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 194837,
+      "domains": 195137,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
     },
     "pooban-china": {
       "domains": 6769,
-      "ipv4": 7921,
-      "ipv6": 11498,
+      "ipv4": 7948,
+      "ipv6": 11754,
       "regexps": 3
     },
     "pooban-facebook": {
@@ -197,11 +197,11 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "66d9c8a89627f580aabe3826c981a3cec90ffb0ecc6106b2ba6bc1e3b6a135c3",
+      "sha256": "69d8f4ac0bb5dba8c451889ff91c8c8d346483b733c068e367fa17334a902285",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
-      "sha256": "26946dd3729821d9994a8f2f9e7570f55e5f436208c5577ceb688d31d57eadb4",
+      "sha256": "c670de11f0427e0915fd02a5eca054ac2aa1f194fc9c2f8207ce424dc620c021",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "china-domain": {
@@ -209,11 +209,11 @@
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"
     },
     "country": {
-      "sha256": "e256d9c92775f33b57579df55765c2fa1ea656c03c2461861e0f34260816be14",
+      "sha256": "eefd4a6ae76396c05f9c377d4e9923ab8befd9f6491e23e5701d6ae7fbb6dbe2",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
-      "sha256": "429645591efdfb2a1835ac753f93b70f66e6d0dfd412f2f1cbfc3f0f86e44611",
+      "sha256": "cbc96e6c0814147d249d93aed9d08e84f7747308cf06bf11787e37f1da069fff",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "openai-domain": {

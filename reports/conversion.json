@@ -3,7 +3,7 @@
   "categories": {
     "pooban-adguard": {
       "counts": {
-        "domains": 194837,
+        "domains": 195137,
         "ipv4": 0,
         "ipv6": 0,
         "regexps": 0
@@ -11,11 +11,11 @@
       "outputs": {
         "pooban-adguard": {
           "domain": 1,
-          "domain_suffix": 194836
+          "domain_suffix": 195136
         },
         "pooban-adguard-domain": {
           "domain": 1,
-          "domain_suffix": 194836
+          "domain_suffix": 195136
         }
       },
       "regexps_copied_verbatim": []
@@ -23,8 +23,8 @@
     "pooban-china": {
       "counts": {
         "domains": 6769,
-        "ipv4": 7921,
-        "ipv6": 11498,
+        "ipv4": 7948,
+        "ipv6": 11754,
         "regexps": 3
       },
       "outputs": {
@@ -32,7 +32,7 @@
           "domain": 44,
           "domain_regex": 3,
           "domain_suffix": 6722,
-          "ip_cidr": 19419
+          "ip_cidr": 19702
         },
         "pooban-china-domain": {
           "domain": 44,
@@ -40,7 +40,7 @@
           "domain_suffix": 6722
         },
         "pooban-china-ip": {
-          "ip_cidr": 19419
+          "ip_cidr": 19702
         }
       },
       "regexps_copied_verbatim": [
