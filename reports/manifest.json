@@ -1,16 +1,16 @@
 {
   "artifacts": {
-    "reports/conversion.json": "5359f8e659e507ef57ca14173cab585b20ca75ceaea2254ee871664e2b8fc5f1",
-    "reports/reference-manifest.json": "ca205b13e16a2df2724b4ebc60d73172a78ef31d9592be6395c0c092e58278c9",
+    "reports/conversion.json": "0db2b4b3f651b2df6e0158b72852a4512dc7a6a4935170843f41f04416a07e5d",
+    "reports/reference-manifest.json": "5aa45230edea515625ca8e47d58333f5df9edc0472dc5d855b5d37857ecc361d",
     "reports/validation.json": "9bdcf1c01a75d43504a2bb6680ace838d53064eda2bef80c762779b86bd5ff77",
-    "rule-set/pooban-adguard-domain.json": "46061c45dda8158c6a44f3dc9b348b6018b3782329c0a185ffd84ca55e069472",
-    "rule-set/pooban-adguard-domain.json.sha256sum": "8f57c208791dbacfa7d8d11d9580fb6f84b3c5bf17a735ff11c40b0551a3e3af",
-    "rule-set/pooban-adguard-domain.srs": "17e3d9012146066391bd3cad7106e97796f90938e590f681ba5846499fac92a9",
-    "rule-set/pooban-adguard-domain.srs.sha256sum": "287bd63dc5f4d152320e00811fd1516cb0d4dd37dc5b8f58e815858b36731c57",
-    "rule-set/pooban-adguard.json": "46061c45dda8158c6a44f3dc9b348b6018b3782329c0a185ffd84ca55e069472",
-    "rule-set/pooban-adguard.json.sha256sum": "e502e0dc94475d691a9064217e07f968dabd7c53f2165a5fc1fae8966967b96f",
-    "rule-set/pooban-adguard.srs": "17e3d9012146066391bd3cad7106e97796f90938e590f681ba5846499fac92a9",
-    "rule-set/pooban-adguard.srs.sha256sum": "360cf91d06e86a32b62e8f8b69d454de40e6f83f8538d15812213560a981ff39",
+    "rule-set/pooban-adguard-domain.json": "58a7baeb88f8c9db733916bcb7cd49711e9ef86d4d8c90a043ef76f3b49897b9",
+    "rule-set/pooban-adguard-domain.json.sha256sum": "13ca3c197fad4608470acf0627fe9d364f3ae41bdf6c19432d366a2bd7934778",
+    "rule-set/pooban-adguard-domain.srs": "b81438b7e1ed788a01cfc000b9f00f7f3e990bb2f5c598f1849cdcddcdb28fcb",
+    "rule-set/pooban-adguard-domain.srs.sha256sum": "402993159c57070397e16c7d6acc88316b1d1dd3075bbcfbda046b248c60a103",
+    "rule-set/pooban-adguard.json": "58a7baeb88f8c9db733916bcb7cd49711e9ef86d4d8c90a043ef76f3b49897b9",
+    "rule-set/pooban-adguard.json.sha256sum": "9e8f9036c02e8fa1ed9b97c2d96abd5a4cc8c12d18df2409a9c619a57ee5bb68",
+    "rule-set/pooban-adguard.srs": "b81438b7e1ed788a01cfc000b9f00f7f3e990bb2f5c598f1849cdcddcdb28fcb",
+    "rule-set/pooban-adguard.srs.sha256sum": "df85bb0eeaeed20ff08dd31527d1b6fad4c44b240e34d32c12c3c0c106c3ba83",
     "rule-set/pooban-china-domain.json": "78585771154c722f1dbde38a4770aee52a2c10c4316a656141ed18351ad0225e",
     "rule-set/pooban-china-domain.json.sha256sum": "265e4383749b01e6f562a775ec503a71d27129312157c539d810afc4acdbcbd2",
     "rule-set/pooban-china-domain.srs": "1b31d9671df45dc9385a515ac7b449a577fa57661ae0554d64198fc90deb3904",
@@ -67,10 +67,10 @@
     "rule-set/pooban-whatsapp.json.sha256sum": "e52d7f062dae46b0f127e9039988fec43de3ab7a0ef7aa453f07002c43fd17a5",
     "rule-set/pooban-whatsapp.srs": "69c3a413c97070f9db7ea836c48998217e2fbfb2535b887e312424da843554a3",
     "rule-set/pooban-whatsapp.srs.sha256sum": "25a796a1520ffcf520403948310e5d6de9bd3d3df1301ac73d3c542cdd37d9bf",
-    "rules/AdGuard/Sources/hostname-blocks.txt": "0748c2c6b91c5f11edbdfca84c1c649b5cf9359a663041e11966980710600357",
+    "rules/AdGuard/Sources/hostname-blocks.txt": "0cbc59640b91568efb25565e907caa3673220902bafd74e16d5fe0f94b8731f0",
     "rules/AdGuard/Sources/omissions.json": "136c085167d9ef73939ded67ee0beddbb10a60d0c3b4a916ded3b48d5dfde01c",
-    "rules/AdGuard/Sources/upstream-filter.txt": "665f08677e4aa858c941eabbd49786f183ecf95f61a1b18fb4645c3f34dea60d",
-    "rules/AdGuard/domains.txt": "0748c2c6b91c5f11edbdfca84c1c649b5cf9359a663041e11966980710600357",
+    "rules/AdGuard/Sources/upstream-filter.txt": "03fda579d82658ec5b04abaa7c764206265debdd657c401e1b0aebdbd3531a94",
+    "rules/AdGuard/domains.txt": "0cbc59640b91568efb25565e907caa3673220902bafd74e16d5fe0f94b8731f0",
     "rules/China/Sources/geolite-country-ip.txt": "dbff6fcfe2475b78b260dd774f3e05003d70f47b794237a561e2799314f6eb31",
     "rules/China/Sources/v2fly-domains.txt": "e25aed52b747873633f8ff9a380decce0553a43a98ea6d908f1521919113474e",
     "rules/China/domains.txt": "e25aed52b747873633f8ff9a380decce0553a43a98ea6d908f1521919113474e",
@@ -97,7 +97,7 @@
   "conversion_omissions": 0,
   "counts": {
     "pooban-adguard": {
-      "domains": 197983,
+      "domains": 198012,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
@@ -150,7 +150,7 @@
   "rule_set_version": 2,
   "sources": {
     "adguard": {
-      "sha256": "665f08677e4aa858c941eabbd49786f183ecf95f61a1b18fb4645c3f34dea60d",
+      "sha256": "03fda579d82658ec5b04abaa7c764206265debdd657c401e1b0aebdbd3531a94",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
