@@ -43,8 +43,6 @@ domain:123860.com
 domain:123912.com
 domain:123952.com
 domain:123957.com
-domain:123juzi.com
-domain:123juzi.net
 domain:123pan.com
 domain:123panpay.com
 domain:123u.com
@@ -1381,6 +1379,7 @@ domain:chaspark.com
 domain:chat.top
 domain:chatdrama.net
 domain:chatqidian.net
+domain:chatterflycdn.com
 domain:chatwrite.net
 domain:chatxiaoxiang.com
 domain:chaz.fun
@@ -2561,6 +2560,7 @@ domain:gitcode.com
 domain:gitcode.net
 domain:gitee.com
 domain:gitee.io
+domain:giteeusercontent.com
 domain:gitv.tv
 domain:gk100.com
 domain:globrand.com
@@ -6031,6 +6031,7 @@ domain:wondercv.com
 domain:wonnder.com
 domain:wooyun.org
 domain:woozooo.com
+domain:workbuddy.host
 domain:worktile.com
 domain:wosaimg.com
 domain:woshipm.com
