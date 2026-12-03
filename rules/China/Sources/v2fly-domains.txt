@@ -372,6 +372,7 @@ domain:95588.com
 domain:95598pay.com
 domain:95ykf.com
 domain:962.net
+domain:96225.com
 domain:9718.com
 domain:97973.com
 domain:97ting.com
@@ -1810,6 +1811,7 @@ domain:cxmt.com
 domain:cy.com
 domain:cyagen.com
 domain:cybtc.com
+domain:cyctapp.com
 domain:cydiabc.top
 domain:cyol.com
 domain:cyol.net
@@ -2371,6 +2373,7 @@ domain:flycua.com
 domain:flyme.com
 domain:flymeauto.com
 domain:fm365.com
+domain:fmetro.net
 domain:fn-mart.com
 domain:fnjiasu.com
 domain:fnnas.com
@@ -2503,6 +2506,7 @@ domain:fymallqa7.com
 domain:fymallqa9.com
 domain:fzaqjy.com
 domain:fzfinancing.com
+domain:fzmtr.com
 domain:fzwqq.com
 domain:g.163.com
 domain:g.click.taobao.com
@@ -2690,6 +2694,7 @@ domain:gzmtr.com
 domain:gzmtrticket.com
 domain:gztv.com
 domain:gzwanju.com
+domain:gzyct.com
 domain:gzyowin.com
 domain:h-adashx.ut.ele.me
 domain:h-adashx.ut.taobao.com
@@ -2833,6 +2838,7 @@ domain:hktheone.com
 domain:hlgdata.com
 domain:hlzqgs.com
 domain:hm.baidu.com
+domain:hmhpay.com
 domain:hmma.baidu.com
 domain:hn-cbec.com
 domain:hnacargo.com
@@ -3024,6 +3030,9 @@ domain:hzchengdun.com
 domain:hzchengdun.net
 domain:hzdtv.tv
 domain:hzman.net
+domain:hzmetro.com
+domain:hzmetro.net
+domain:i-amtr.com
 domain:i.snssdk.com
 domain:i360mall.com
 domain:i3839.com
@@ -5220,6 +5229,7 @@ domain:szfw.org
 domain:szhdy.com
 domain:szhk.com
 domain:szlcsc.com
+domain:szlhtram.com
 domain:szmc.net
 domain:sznews.com
 domain:szpgm.com
@@ -6245,7 +6255,6 @@ domain:xiezuocat.com
 domain:xiguaapp.com
 domain:xiguashipin.net
 domain:xiguavideo.net
-domain:xihuan
 domain:xilu.com
 domain:ximalaya.com
 domain:xin.xin
@@ -6283,6 +6292,8 @@ domain:xjoycity.com
 domain:xkw.com
 domain:xmcdn.com
 domain:xmcimg.com
+domain:xmecard.com
+domain:xmgdjt.net
 domain:xmhouse.com
 domain:xmoj.tech
 domain:xn--1qqw23a
@@ -6296,6 +6307,7 @@ domain:xn--6qq986b3xl
 domain:xn--8y0a063a
 domain:xn--9et52u
 domain:xn--9krt00a
+domain:xn--ces58mzziik1c.com
 domain:xn--czr694b
 domain:xn--czrs0t
 domain:xn--czru2d

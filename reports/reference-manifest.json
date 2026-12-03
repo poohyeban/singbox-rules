@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 199199,
+    "blocks_before_exceptions": 199051,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 212,
     "important_conservatively_lowered": 5,
-    "input": 199467,
+    "input": 199319,
     "omitted": 766,
-    "output": 198490
+    "output": 198342
   },
   "artifacts": {
     "geoip.dat": "c2628d0efe77000cab50314589581126f260c8e1f51af2405673c00c2a5a47d9",
-    "geosite.dat": "98809b4a94a06ebcff4fc0005fd77acd76a412f92ace21e84465d3817a9f47b4"
+    "geosite.dat": "e571eead0586bd73dab521f3bdcc576046f64ae140f26d832bab2efa419b29d6"
   },
   "asn_records": {
     "401518": 2,
@@ -20,13 +20,13 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 198490,
+      "domains": 198342,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
     },
     "pooban-china": {
-      "domains": 6838,
+      "domains": 6850,
       "ipv4": 7950,
       "ipv6": 11755,
       "regexps": 3
@@ -197,7 +197,7 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "0bc9c696dee5118166e4a653dd2d4ab961764f4962d7e185a1ae8d20665a1677",
+      "sha256": "7ddf3f074d31a582e6632e31df1c97d12e25f505e3ed84cacc924caebede4c26",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
@@ -205,7 +205,7 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "china-domain": {
-      "sha256": "9f2b7f33ee04cc87d3287b9a6208fd0cf14936402e5ab6b70661a68f5e7bcfd6",
+      "sha256": "f0205a53914b99ea3f8cf1df73b57ebff03471ae7a76ca3bdda054771c8f5048",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"
     },
     "country": {
@@ -213,7 +213,7 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
-      "sha256": "6dc0fb3e0550834eaa984d53833a7a56a87b832d413131a65d1fae7d4e05f6fe",
+      "sha256": "538f8bdcc662c3cb6b7cc9b9f8ddf053fe2f73b7b92263f03e8329c18009a7ec",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "openai-domain": {
