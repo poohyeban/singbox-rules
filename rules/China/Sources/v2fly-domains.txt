@@ -698,7 +698,6 @@ domain:amzndns-cn.com
 domain:amzndns-cn.net
 domain:analog.com
 domain:analytics.163.com
-domain:analytics.tiktok.com
 domain:anav.com
 domain:andfx.net
 domain:anfensi.com
@@ -2085,7 +2084,6 @@ domain:drmcmm.baidu.com
 domain:drp321.com
 domain:druid.vip
 domain:drvceo.com
-domain:dt.dbankcloud.ru
 domain:dtstatic.com
 domain:du8.ltd
 domain:dualstack-logs.amap.com
@@ -2885,7 +2883,6 @@ domain:htcases.com
 domain:hteacher.net
 domain:htjsq.com
 domain:htjsq.mobi
-domain:htrace.wetvinfo.com
 domain:htsec.com
 domain:httpdns-api.aliyuncs.com
 domain:httpdns-browser.platform.dbankcloud.cn

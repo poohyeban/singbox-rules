@@ -10,6 +10,8 @@ domain:oaiusercontent.com
 domain:openai.com
 domain:openai.com.cdn.cloudflare.net
 domain:openai.org
+domain:openaimerge.com
+domain:searchgpt.com
 domain:sora.com
 domain:turn.livekit.cloud
 full:android.chat.openai.com
@@ -18,6 +20,8 @@ full:browser-intake-datadoghq.com
 full:chat.openai.com
 full:desktop.chat.openai.com
 full:ios.chat.openai.com
+full:o207216.ingest.sentry.io
+full:o207216.ingest.us.sentry.io
 full:o33249.ingest.sentry.io
 full:o33249.ingest.us.sentry.io
 full:openai.qualtrics.com

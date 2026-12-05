@@ -1,28 +1,28 @@
 {
   "artifacts": {
-    "reports/conversion.json": "4f0370b43a727ef86fdd33287fb0f4f63d8e7d14857d22b5466dfbfbf171a7b3",
-    "reports/reference-manifest.json": "6c5d2888766ffa3020faa763fadba5b0be7005e7973f22d353dd78a42c62e5da",
+    "reports/conversion.json": "135de4b80d14e482a7a00dea80cda6c28321e3ca055148aef84e0ccc0c024ad2",
+    "reports/reference-manifest.json": "47e53de39c3ed50c163307bb999137f53d06b2eac216a23bb70ab04745f59a6d",
     "reports/validation.json": "8ed87bdf3163c501cea8c54f39616ec905586fac80793a593567367412a51a32",
-    "rule-set/pooban-adguard-domain.json": "ada7051b76bf3164164b0dbaa1f92a47df15ec8700ef0f0e6d1fd52a3379cc95",
-    "rule-set/pooban-adguard-domain.json.sha256sum": "093f757c6ab6f946c440d05c6b63daa73c4beade6ebc4f68c24d09326b77d4f5",
-    "rule-set/pooban-adguard-domain.srs": "127b6cd8efa623a7c4671454f383d161f2969310ade83a5c9ce69b6dcf33d7d5",
-    "rule-set/pooban-adguard-domain.srs.sha256sum": "d2788e00bddfcd908acafced3092b619c98fd730586ac50b2e3699d4f2f83e8a",
-    "rule-set/pooban-adguard.json": "ada7051b76bf3164164b0dbaa1f92a47df15ec8700ef0f0e6d1fd52a3379cc95",
-    "rule-set/pooban-adguard.json.sha256sum": "305aaa4c71ac3f6bb4fa66aebb144c26a8d0b30e220599ec63f50dd760617f0f",
-    "rule-set/pooban-adguard.srs": "127b6cd8efa623a7c4671454f383d161f2969310ade83a5c9ce69b6dcf33d7d5",
-    "rule-set/pooban-adguard.srs.sha256sum": "ecf954a788484f43d7b65fdb1e5c4c856a2df385a852fbf133172c3b50a4cbdf",
-    "rule-set/pooban-china-domain.json": "37e8c568a3fb890b6a714927ad42f218ce46bd5214973194fb8160ddc2e73665",
-    "rule-set/pooban-china-domain.json.sha256sum": "bfc808f5455d246b5030e92cfce337217cef28b301a0ca98d555fc9b653ec0d5",
-    "rule-set/pooban-china-domain.srs": "afb0bc02af1a641e20d0baaa1ca82188b063319ffebf0282c0c8e26722b5049f",
-    "rule-set/pooban-china-domain.srs.sha256sum": "0327d9d39b353af0b1eee893d46f4bccb98a8225db24ba5e00b07f515ee98175",
+    "rule-set/pooban-adguard-domain.json": "725e8f391d7b26128330d3d446e0b40d9707d88a3aa64ff3aebc0405dc96bf44",
+    "rule-set/pooban-adguard-domain.json.sha256sum": "34a5aba749f6b4a1b5d362669d3c01031dd602221bba786fcefc71c76090b7bc",
+    "rule-set/pooban-adguard-domain.srs": "b753d7bdc0fe62df234cdf01625b966ad6cb6cdbfb373d6305547c5da5ae1f6d",
+    "rule-set/pooban-adguard-domain.srs.sha256sum": "03cb067943dad6f848abd5e9140245ca4d556e95f124fa89ce60c879c8bb9b3f",
+    "rule-set/pooban-adguard.json": "725e8f391d7b26128330d3d446e0b40d9707d88a3aa64ff3aebc0405dc96bf44",
+    "rule-set/pooban-adguard.json.sha256sum": "3bce91312d558db6d0255df0e8ed05c4efc6d4bf404f0f5fbddca4b9fb0801fd",
+    "rule-set/pooban-adguard.srs": "b753d7bdc0fe62df234cdf01625b966ad6cb6cdbfb373d6305547c5da5ae1f6d",
+    "rule-set/pooban-adguard.srs.sha256sum": "2df2a0ed17092c1317219e1900b6b54c478adec1a156c79b15f6154be2f688a4",
+    "rule-set/pooban-china-domain.json": "925b7c2492adc124e199d696314f464c300ddc01d44fc4a883a536d0a838907b",
+    "rule-set/pooban-china-domain.json.sha256sum": "fb2d3455c2b2e2847a21c0c8156515b4c33315d1051c13fd67393c68d2c1270d",
+    "rule-set/pooban-china-domain.srs": "6cbe35ce9b4dc42294c10f444e1a6295807bd9cbdeb6fe98244475c5155a1686",
+    "rule-set/pooban-china-domain.srs.sha256sum": "9fde0e9edcc3c9a68913dd07a626e2ed58244abb476168390ff7d2a1a6866392",
     "rule-set/pooban-china-ip.json": "c18a774f00582e8b8503e1ab95470fae57495c2819ebdef6278aa50147921934",
     "rule-set/pooban-china-ip.json.sha256sum": "451dc128ebd6354cd717f3854d86f78572d2041cd4ffb69d1256b9c69a48b216",
     "rule-set/pooban-china-ip.srs": "9e4aa476200b565ce97da4481cc3ced64eca848fb17333889fde9d2561f9ea3e",
     "rule-set/pooban-china-ip.srs.sha256sum": "607a6d1b5334bb9e7383348dc6189a6f8cc6e50776e85c24b9afec8fc3ed071b",
-    "rule-set/pooban-china.json": "9248434ed41300faf4e47fed570143a2aa91dc3b4af96a435eecb4357db16386",
-    "rule-set/pooban-china.json.sha256sum": "7132c9facffcb17404aa38dc938903b6e1f760d5e415c6d63953ffbec0a0e53c",
-    "rule-set/pooban-china.srs": "833d09bdc21aefeb158a43e30ea78f45009c122897c991984825f5b3fc9dd5c5",
-    "rule-set/pooban-china.srs.sha256sum": "6d9f646370c7c44c2a88891615a5b233d92e0d7b9f57d1e356b4a7a9525fcf91",
+    "rule-set/pooban-china.json": "707f5fbc17f8739ce80d621988c2fa5d2810066d418b8d87ddf3dbb28ed21ccb",
+    "rule-set/pooban-china.json.sha256sum": "4ef9e28b89211bf16c1071e7293479c649492f6643f5734e3be878cfc6d3fd86",
+    "rule-set/pooban-china.srs": "cfabfabef5e36866bf8a7644f2a79a86a49a6e334872d7b5c02006afc2d968db",
+    "rule-set/pooban-china.srs.sha256sum": "884e3da26c01014885ea69e4bc6aac078ac6a659427c1429cf25f6c6e74ca9f7",
     "rule-set/pooban-facebook-domain.json": "022cedb919bd7fb8e2a7b1fbbc479b879c1592fe9fb62c8cfb74120dc670ae38",
     "rule-set/pooban-facebook-domain.json.sha256sum": "791b2d4b063000a11d60609293b7e8d6dc1aff4286b89ae4dc75604bb467bfd1",
     "rule-set/pooban-facebook-domain.srs": "fc8015ddc4cf69fd2a6cafce0c439d0ab4d6ab3870b521b472153e696fe43e95",
@@ -47,18 +47,18 @@
     "rule-set/pooban-instagram.json.sha256sum": "ee48150a12baa56617db516481f3d6c9f3707897b2b4636914fd8da99e4a9ade",
     "rule-set/pooban-instagram.srs": "9a08146710ab0b37dab0029d5b88fe18a0f6ad8d6181caa08871feb86dca1845",
     "rule-set/pooban-instagram.srs.sha256sum": "e231a7322f936cc193c58d62538f083de7b08eca1d866f5f9c16529beb6bfa1f",
-    "rule-set/pooban-openai-domain.json": "a7d1f1c8403058714471799e49e03f8478ec60fe448b0130a65e2251497c87ab",
-    "rule-set/pooban-openai-domain.json.sha256sum": "56effd36a6f66661f32d38ccef7c25df38ce74718e0e1df0875d3b15a17f2202",
-    "rule-set/pooban-openai-domain.srs": "0dab8a76c1c857e9dd01cb9911e3ae496f53384b204be8de8dcaac9e29b6caeb",
-    "rule-set/pooban-openai-domain.srs.sha256sum": "f384bf6b8f04d6b37358070c8fb9cf199e09b919e33459730defd7d9889a46d1",
-    "rule-set/pooban-openai-ip.json": "258e16d18cc8cd0438d84e5c42399624c545a6222f24ae08c005f2003aee7542",
-    "rule-set/pooban-openai-ip.json.sha256sum": "fdbbd5c055a543ac6ce79d02548c7149a969a6a8719e8ec992eea060c2a4df58",
-    "rule-set/pooban-openai-ip.srs": "3b7741d968bbe70ac5d82f896bc10d9efad0181d6c58cb6c2ce918088013f89e",
-    "rule-set/pooban-openai-ip.srs.sha256sum": "d0bfafca4b3f3bc274dbdfe6490ffea2c31559e24e919471b536fae44678cdc2",
-    "rule-set/pooban-openai.json": "685492aaa42e57b0e31d3ef58d47504710a07205e317ecb9286be33e8ca36cc8",
-    "rule-set/pooban-openai.json.sha256sum": "195701f9d6928dc798d4f24cc971cf1f7491f8df64cffe2fdc3a2ece05a0bd38",
-    "rule-set/pooban-openai.srs": "c66be0028d88121b05c18a68b612d6a6112e0af7a07ea30e23fa8e3350b4cc42",
-    "rule-set/pooban-openai.srs.sha256sum": "3409ff89b2e3e1f2b45af2e787162504eee9827508405bff84d82940866fb9bc",
+    "rule-set/pooban-openai-domain.json": "30c771b2557368ccb9fe35b19a3b5ed7c3c13f965586e522285f502e9f0ae8d4",
+    "rule-set/pooban-openai-domain.json.sha256sum": "18b6849317e09eb07a37e3b638cadd11cff44662e7364102c97bf85f1a42a796",
+    "rule-set/pooban-openai-domain.srs": "c46753499e296d63185a806ab0692a3757042f02eb3ea6dd0dad2d3701dc56ea",
+    "rule-set/pooban-openai-domain.srs.sha256sum": "02361394c42175af0bdc028780a85f0709b0fbb8979eb17513ce3d379a757b5c",
+    "rule-set/pooban-openai-ip.json": "2d5121c7ed72df9e620dba22a57efd9557b6c07548cae39aa1710d0bd2a13d13",
+    "rule-set/pooban-openai-ip.json.sha256sum": "fcc4839c5999312fe81835eadd908a770c95fba562ad951c06e5a41132f19565",
+    "rule-set/pooban-openai-ip.srs": "23d824395b6522dd9925023d5f85168b9c4a480de10affcdb79a3aba65b5efa1",
+    "rule-set/pooban-openai-ip.srs.sha256sum": "5a4750c2c60ac2fc487a35a54c41dfca431555b648304b8dd6afcaeb79ee85bb",
+    "rule-set/pooban-openai.json": "f3021d6e1b2786167a86dcc7722733a07623be184257bf7d6c742c99af98a0b8",
+    "rule-set/pooban-openai.json.sha256sum": "f02a415632ccf8c07d091896e0c1df0b017e5998cab5684fa0fdf9f9f7319c49",
+    "rule-set/pooban-openai.srs": "fe4d71653b28bd30ee404aeaec5c4b7dcc01df2de14cda42d50643d4fe7f330f",
+    "rule-set/pooban-openai.srs.sha256sum": "8faec02f94f876b26c3e3023b5b27ddd897c41376ff413cfedab2a712e8c5420",
     "rule-set/pooban-whatsapp-domain.json": "fed1b351dbf0d58d3244c7656f276cca50ad50561c1a5fb6bf9959960ef88cd2",
     "rule-set/pooban-whatsapp-domain.json.sha256sum": "4bdde3d40e850bc5eb379eec21204ee67f733bb5cea546a6a633375d3c09adc9",
     "rule-set/pooban-whatsapp-domain.srs": "69c3a413c97070f9db7ea836c48998217e2fbfb2535b887e312424da843554a3",
@@ -67,13 +67,13 @@
     "rule-set/pooban-whatsapp.json.sha256sum": "e52d7f062dae46b0f127e9039988fec43de3ab7a0ef7aa453f07002c43fd17a5",
     "rule-set/pooban-whatsapp.srs": "69c3a413c97070f9db7ea836c48998217e2fbfb2535b887e312424da843554a3",
     "rule-set/pooban-whatsapp.srs.sha256sum": "25a796a1520ffcf520403948310e5d6de9bd3d3df1301ac73d3c542cdd37d9bf",
-    "rules/AdGuard/Sources/hostname-blocks.txt": "4c6cfd32aa95df16501e06587e9626d8ca557fd7e3e21835d2d261b809304e71",
+    "rules/AdGuard/Sources/hostname-blocks.txt": "553d598d2c0053a54006804230cb5151e2e2e9703f3db99c83c9aa81a16af44b",
     "rules/AdGuard/Sources/omissions.json": "136c085167d9ef73939ded67ee0beddbb10a60d0c3b4a916ded3b48d5dfde01c",
-    "rules/AdGuard/Sources/upstream-filter.txt": "c1820aacfda252b8084f5a47cd08659c823ad670acd00ca1fbb5b6129f6d2f29",
-    "rules/AdGuard/domains.txt": "4c6cfd32aa95df16501e06587e9626d8ca557fd7e3e21835d2d261b809304e71",
+    "rules/AdGuard/Sources/upstream-filter.txt": "3200fd0a761edba058eff9a2348a7e6eb14a693fb64542cdde3e7b4c0fd189c5",
+    "rules/AdGuard/domains.txt": "553d598d2c0053a54006804230cb5151e2e2e9703f3db99c83c9aa81a16af44b",
     "rules/China/Sources/geolite-country-ip.txt": "53d930f7ce513512441e1c406a84f72fa128b24a926012798fdb4bbd284a3078",
-    "rules/China/Sources/v2fly-domains.txt": "d1a9303207ba0e3e1bd9874abc45486ad284d3b572152e2e6f8ae751cbbc5258",
-    "rules/China/domains.txt": "d1a9303207ba0e3e1bd9874abc45486ad284d3b572152e2e6f8ae751cbbc5258",
+    "rules/China/Sources/v2fly-domains.txt": "c78fcf69f8c1838e341ce9225b0119371f8a08267a4fd867ac6f0a78e7d66964",
+    "rules/China/domains.txt": "c78fcf69f8c1838e341ce9225b0119371f8a08267a4fd867ac6f0a78e7d66964",
     "rules/China/ip.txt": "53d930f7ce513512441e1c406a84f72fa128b24a926012798fdb4bbd284a3078",
     "rules/Facebook/Sources/sukka-domains.txt": "6b634b0f24278573bf6348816555b7c432442e83dfb490b1d84662cad41289b7",
     "rules/Facebook/Sources/v2fly-domains.txt": "31b05e7d835d143704cf9d05d890f18dcd982f8557b66508525ef992109e917d",
@@ -83,12 +83,12 @@
     "rules/Instagram/Sources/sukka-domains.txt": "12d587ceb6449c305fda7831f147eb170dbbbc7093ecb82a5085fb7cc209b7e1",
     "rules/Instagram/Sources/v2fly-domains.txt": "e9bc9dfca25dde915f1ff2b752c042c8ada8e6705479a02e6b2212abfe16e0d2",
     "rules/Instagram/domains.txt": "00ebd05fbc3085aa8c2a95a7d05b249d4c3ffe788eac710f4035bcf098eef2f7",
-    "rules/OpenAI/Sources/geolite-asn-ip.txt": "1709d49f55fe27dfd8db343d23155c0919cdc710b27f37dfc40468dff7e738c6",
+    "rules/OpenAI/Sources/geolite-asn-ip.txt": "33b4daeeab2b5dd8f38f83670203f5e83b018bad71161f44d39123bb31d28a15",
     "rules/OpenAI/Sources/official-domains.txt": "030a72c1ee747f63132af141e59719ea7e7e4f1083b0c8954510dea0d96b1b3a",
-    "rules/OpenAI/Sources/v2fly-domains.txt": "4c57d66df1d76494d670ebb518afbe1b63cfa674ff5c732af59e2b024243a075",
-    "rules/OpenAI/Sources/voice-ip.txt": "b0eea85d4fc4ca42a3f8915ee06742f7039db00e7e7ffcc0e27ba599a5b50bbf",
-    "rules/OpenAI/domains.txt": "0d329bb409156102618d5424049794aaa101c9ffd761b4b218b454e5f9c81e3f",
-    "rules/OpenAI/ip.txt": "585e224f035bcfc6bb8d8cb44bee640db6d362ec2799a4f09baa81fb614cb84a",
+    "rules/OpenAI/Sources/v2fly-domains.txt": "6cc4c96a1f5bbbfeb541cfdd6344c3ea9416e1cc0354f27a64f0fb09b48b9912",
+    "rules/OpenAI/Sources/voice-ip.txt": "ce5a3c306e95fee21d87473f5aa42616bb86c6439c7d5223e043a50f336b7c79",
+    "rules/OpenAI/domains.txt": "e10b3d051f25c92691523033a95bbf6668c0aae5e77ab8938ecea074fff8b87d",
+    "rules/OpenAI/ip.txt": "52a175df891b2c1b48800166673aef2966a154310b9a5d283aad635c93898465",
     "rules/WhatsApp/Sources/sukka-domains.txt": "9a8703a3f8a7d7ab0e5a3c470b6d65694d52aaa6d123875f57d65fdacaf18f8b",
     "rules/WhatsApp/Sources/v2fly-domains.txt": "7cd5d94dea52e5d791604ef45b2872ff3677eed49a701753487874ffbddd0a41",
     "rules/WhatsApp/domains.txt": "7cd5d94dea52e5d791604ef45b2872ff3677eed49a701753487874ffbddd0a41"
@@ -97,13 +97,13 @@
   "conversion_omissions": 0,
   "counts": {
     "pooban-adguard": {
-      "domains": 198577,
+      "domains": 198745,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
     },
     "pooban-china": {
-      "domains": 6850,
+      "domains": 6847,
       "ipv4": 7950,
       "ipv6": 11755,
       "regexps": 3
@@ -127,8 +127,8 @@
       "regexps": 0
     },
     "pooban-openai": {
-      "domains": 38,
-      "ipv4": 575,
+      "domains": 42,
+      "ipv4": 578,
       "ipv6": 0,
       "regexps": 7
     },
@@ -150,15 +150,15 @@
   "rule_set_version": 2,
   "sources": {
     "adguard": {
-      "sha256": "c1820aacfda252b8084f5a47cd08659c823ad670acd00ca1fbb5b6129f6d2f29",
+      "sha256": "3200fd0a761edba058eff9a2348a7e6eb14a693fb64542cdde3e7b4c0fd189c5",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
-      "sha256": "d69c68d643854eb336c7ab73435af5c4dabba5357adc963d7f076f54550feb75",
+      "sha256": "96c4f9f64afbac1d3584fa6a31e522a1d0ff79aa76964e69e3c98106ffaa6f39",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "china-domain": {
-      "sha256": "f0205a53914b99ea3f8cf1df73b57ebff03471ae7a76ca3bdda054771c8f5048",
+      "sha256": "b76e55b05a4d7e53b8ab30647468f1ae8f21365b377d8beb3f60ae63177f173d",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"
     },
     "country": {
@@ -166,11 +166,11 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
-      "sha256": "538f8bdcc662c3cb6b7cc9b9f8ddf053fe2f73b7b92263f03e8329c18009a7ec",
+      "sha256": "4372f41366c71cc4af2af8f514191c590df47028a56c167fb1f75e1f744a6e62",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "openai-domain": {
-      "sha256": "25d53e9af3e04d926210d6436bd791594ef4b86f2dc3c108510ac8059d76d969",
+      "sha256": "438ee0344c3fd05bd6a519495fbf4842b6421ce9b3a55ae06a5d312cb894baba",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai"
     },
     "sukka-meta": {
@@ -178,7 +178,7 @@
       "url": "https://raw.githubusercontent.com/SukkaW/Surge/master/Source/non_ip/global.conf"
     },
     "voice": {
-      "sha256": "c2499bc1a900335ded87a383ac06f8ade993e1bc7aae4d7c749b75bfde37e460",
+      "sha256": "222f6f45c1f05930abb815c00e085e8801ad68fbefee01575e37322d702831ad",
       "url": "https://openai.com/chatgpt-voice.json"
     }
   },
