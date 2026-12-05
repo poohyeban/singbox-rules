@@ -3,7 +3,7 @@
   "categories": {
     "pooban-adguard": {
       "counts": {
-        "domains": 198815,
+        "domains": 199111,
         "ipv4": 0,
         "ipv6": 0,
         "regexps": 0
@@ -11,11 +11,11 @@
       "outputs": {
         "pooban-adguard": {
           "domain": 1,
-          "domain_suffix": 198814
+          "domain_suffix": 199110
         },
         "pooban-adguard-domain": {
           "domain": 1,
-          "domain_suffix": 198814
+          "domain_suffix": 199110
         }
       },
       "regexps_copied_verbatim": []
@@ -112,7 +112,7 @@
     "pooban-openai": {
       "counts": {
         "domains": 42,
-        "ipv4": 594,
+        "ipv4": 601,
         "ipv6": 0,
         "regexps": 7
       },
@@ -121,7 +121,7 @@
           "domain": 19,
           "domain_regex": 7,
           "domain_suffix": 16,
-          "ip_cidr": 594
+          "ip_cidr": 601
         },
         "pooban-openai-domain": {
           "domain": 19,
@@ -129,7 +129,7 @@
           "domain_suffix": 16
         },
         "pooban-openai-ip": {
-          "ip_cidr": 594
+          "ip_cidr": 601
         }
       },
       "regexps_copied_verbatim": [

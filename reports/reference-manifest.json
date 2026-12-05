@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 199524,
+    "blocks_before_exceptions": 199820,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 212,
     "important_conservatively_lowered": 5,
-    "input": 199792,
+    "input": 200088,
     "omitted": 766,
-    "output": 198815
+    "output": 199111
   },
   "artifacts": {
-    "geoip.dat": "3d3b2f49d05c4570364732e96761db77d876d8a9dd7bd5342b2d412f2b965012",
-    "geosite.dat": "f098a61ef054705644622c7a9c6cf732d47bc11827b332600437b1e63b284926"
+    "geoip.dat": "2b08d12736fefcf79edbfb58a2747752e37f4a23bef432e36660860be2c05f7e",
+    "geosite.dat": "0850f1abe3a14cdc72caddf1d52230e2574a5b08a0ce9b41cff6f031e4057c1c"
   },
   "asn_records": {
     "401518": 3,
@@ -20,7 +20,7 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 198815,
+      "domains": 199111,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
@@ -51,7 +51,7 @@
     },
     "pooban-openai": {
       "domains": 42,
-      "ipv4": 594,
+      "ipv4": 601,
       "ipv6": 0,
       "regexps": 7
     },
@@ -197,7 +197,7 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "8f8a2e9de2d276ac4deb070938dda3dae54ab162cbd75c97a34bb10c4d25c610",
+      "sha256": "187b561a6b9a9cde83bd9903cbb4018623e4ec2b7d718bd6c6b91a8c94da2332",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
@@ -213,7 +213,7 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
-      "sha256": "4372f41366c71cc4af2af8f514191c590df47028a56c167fb1f75e1f744a6e62",
+      "sha256": "ae1170d7b1b04fa77bacc772fbf2863d410bf037b69e7b8200b11c29de7220fd",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "openai-domain": {
@@ -225,7 +225,7 @@
       "url": "https://raw.githubusercontent.com/SukkaW/Surge/master/Source/non_ip/global.conf"
     },
     "voice": {
-      "sha256": "b378eb590bb36d8ffa2dbdf057e8d6f803cb5e51abcbb19df026ab3deafe6f66",
+      "sha256": "be310fd0d82216f48c9a2b61b5cf339bd07b11c7cc0e95bf331ab71b14358135",
       "url": "https://openai.com/chatgpt-voice.json"
     }
   },
