@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 199454,
+    "blocks_before_exceptions": 199524,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 212,
     "important_conservatively_lowered": 5,
-    "input": 199722,
+    "input": 199792,
     "omitted": 766,
-    "output": 198745
+    "output": 198815
   },
   "artifacts": {
-    "geoip.dat": "aca2e76b7c5940ca9328fa55311cd88ddd27b2da6422bf878f6fe9e5dd11c7ad",
-    "geosite.dat": "3c775fa46d9df707209cd03789d0ec69af90794e7ca9d5c235b829eb35242646"
+    "geoip.dat": "3d3b2f49d05c4570364732e96761db77d876d8a9dd7bd5342b2d412f2b965012",
+    "geosite.dat": "f098a61ef054705644622c7a9c6cf732d47bc11827b332600437b1e63b284926"
   },
   "asn_records": {
     "401518": 3,
@@ -20,7 +20,7 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 198745,
+      "domains": 198815,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
@@ -51,7 +51,7 @@
     },
     "pooban-openai": {
       "domains": 42,
-      "ipv4": 578,
+      "ipv4": 594,
       "ipv6": 0,
       "regexps": 7
     },
@@ -197,7 +197,7 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "3200fd0a761edba058eff9a2348a7e6eb14a693fb64542cdde3e7b4c0fd189c5",
+      "sha256": "8f8a2e9de2d276ac4deb070938dda3dae54ab162cbd75c97a34bb10c4d25c610",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
@@ -225,7 +225,7 @@
       "url": "https://raw.githubusercontent.com/SukkaW/Surge/master/Source/non_ip/global.conf"
     },
     "voice": {
-      "sha256": "222f6f45c1f05930abb815c00e085e8801ad68fbefee01575e37322d702831ad",
+      "sha256": "b378eb590bb36d8ffa2dbdf057e8d6f803cb5e51abcbb19df026ab3deafe6f66",
       "url": "https://openai.com/chatgpt-voice.json"
     }
   },
