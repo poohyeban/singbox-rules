@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 200228,
+    "blocks_before_exceptions": 201710,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 212,
     "important_conservatively_lowered": 5,
-    "input": 200496,
-    "omitted": 766,
-    "output": 199519
+    "input": 201978,
+    "omitted": 767,
+    "output": 201000
   },
   "artifacts": {
-    "geoip.dat": "2b08d12736fefcf79edbfb58a2747752e37f4a23bef432e36660860be2c05f7e",
-    "geosite.dat": "1d1d058ed219a83096e015bda169f3bc96a0bd0d65b393e2bb8d3bec746a265b"
+    "geoip.dat": "6566f33925c3436a6407b061d1b2b64e1e13e0a4fe5331a366a97c8704c6cdea",
+    "geosite.dat": "2708ee4f586e3c640b323349826ae8c06feea53a30ba0c32222c1b4a40f8c1ce"
   },
   "asn_records": {
     "401518": 3,
@@ -20,15 +20,15 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 199519,
+      "domains": 201000,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
     },
     "pooban-china": {
       "domains": 6847,
-      "ipv4": 7950,
-      "ipv6": 11755,
+      "ipv4": 7958,
+      "ipv6": 11753,
       "regexps": 3
     },
     "pooban-facebook": {
@@ -51,7 +51,7 @@
     },
     "pooban-openai": {
       "domains": 42,
-      "ipv4": 601,
+      "ipv4": 846,
       "ipv6": 0,
       "regexps": 7
     },
@@ -197,11 +197,11 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "94c03314fcf34933db066af898cdc7e45fc80d0c000dd1887d4b3d055875f094",
+      "sha256": "172140142e73028c9859e65684afc5b3fcf71e0f816c4405cf60925d181bf640",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
-      "sha256": "96c4f9f64afbac1d3584fa6a31e522a1d0ff79aa76964e69e3c98106ffaa6f39",
+      "sha256": "e7be72c17c70934e3b3fa8fd0d6a2f463ae264b5baaaa67ce18081cce8a6446b",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "china-domain": {
@@ -209,7 +209,7 @@
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"
     },
     "country": {
-      "sha256": "6d0ac0a7716a1c1487b9fe4a4aeae9069bc3c19ba9bdae73999cc5342f71c50f",
+      "sha256": "d03d599838f0f3c6e10f0784882a63c990b0b78f57f5d1fbafb421f5a92908ec",
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
@@ -225,7 +225,7 @@
       "url": "https://raw.githubusercontent.com/SukkaW/Surge/master/Source/non_ip/global.conf"
     },
     "voice": {
-      "sha256": "be310fd0d82216f48c9a2b61b5cf339bd07b11c7cc0e95bf331ab71b14358135",
+      "sha256": "79153c81aef617d9d80cd9b99b290e0db0b5ca71684286c2b46f91ecff6fd88b",
       "url": "https://openai.com/chatgpt-voice.json"
     }
   },
