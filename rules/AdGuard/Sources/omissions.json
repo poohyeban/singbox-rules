@@ -405,6 +405,10 @@
   },
   {
     "reason": "exception-overlap-or-not-provably-disjoint",
+    "rule": "domain:tourism.visitorlando.com"
+  },
+  {
+    "reason": "exception-overlap-or-not-provably-disjoint",
     "rule": "domain:tr.line.me"
   },
   {
