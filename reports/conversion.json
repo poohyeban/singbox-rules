@@ -3,7 +3,7 @@
   "categories": {
     "pooban-adguard": {
       "counts": {
-        "domains": 202211,
+        "domains": 202554,
         "ipv4": 0,
         "ipv6": 0,
         "regexps": 0
@@ -11,11 +11,11 @@
       "outputs": {
         "pooban-adguard": {
           "domain": 1,
-          "domain_suffix": 202210
+          "domain_suffix": 202553
         },
         "pooban-adguard-domain": {
           "domain": 1,
-          "domain_suffix": 202210
+          "domain_suffix": 202553
         }
       },
       "regexps_copied_verbatim": []
@@ -70,21 +70,21 @@
     },
     "pooban-google": {
       "counts": {
-        "domains": 1126,
+        "domains": 1133,
         "ipv4": 0,
         "ipv6": 0,
         "regexps": 2
       },
       "outputs": {
         "pooban-google": {
-          "domain": 239,
+          "domain": 245,
           "domain_regex": 2,
-          "domain_suffix": 885
+          "domain_suffix": 886
         },
         "pooban-google-domain": {
-          "domain": 239,
+          "domain": 245,
           "domain_regex": 2,
-          "domain_suffix": 885
+          "domain_suffix": 886
         }
       },
       "regexps_copied_verbatim": [
@@ -112,7 +112,7 @@
     "pooban-openai": {
       "counts": {
         "domains": 42,
-        "ipv4": 868,
+        "ipv4": 856,
         "ipv6": 0,
         "regexps": 7
       },
@@ -121,7 +121,7 @@
           "domain": 19,
           "domain_regex": 7,
           "domain_suffix": 16,
-          "ip_cidr": 868
+          "ip_cidr": 856
         },
         "pooban-openai-domain": {
           "domain": 19,
@@ -129,7 +129,7 @@
           "domain_suffix": 16
         },
         "pooban-openai-ip": {
-          "ip_cidr": 868
+          "ip_cidr": 856
         }
       },
       "regexps_copied_verbatim": [
@@ -161,7 +161,7 @@
     }
   },
   "failure_policy": "Unknown syntax, altered inventory, engine errors, unexpected shrink or reference drift stop publication",
-  "inherited_adguard_diagnostics": 768,
+  "inherited_adguard_diagnostics": 769,
   "mapping": {
     "domain": "domain_suffix",
     "full": "domain",

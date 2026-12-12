@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 202922,
+    "blocks_before_exceptions": 203266,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 213,
     "important_conservatively_lowered": 5,
-    "input": 203191,
-    "omitted": 768,
-    "output": 202211
+    "input": 203535,
+    "omitted": 769,
+    "output": 202554
   },
   "artifacts": {
-    "geoip.dat": "2ca61a365502e1fb8f0048e5cfc88648a7e9f0621be64626c98148763b98ac90",
-    "geosite.dat": "4d35e372dd7dc88f51e1e3f2d184245c5fdcc88bddb314a90b9b6b72a09f7ee9"
+    "geoip.dat": "edde382da04254a662595635333635226cd6ca117a88c40c2445b2d25f7e7e76",
+    "geosite.dat": "bd499561436a82790236b5949b52746f884d01a1a59f4d36d615e34f17f7822a"
   },
   "asn_records": {
     "401518": 3,
@@ -20,7 +20,7 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 202211,
+      "domains": 202554,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
@@ -38,7 +38,7 @@
       "regexps": 0
     },
     "pooban-google": {
-      "domains": 1126,
+      "domains": 1133,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 2
@@ -51,7 +51,7 @@
     },
     "pooban-openai": {
       "domains": 42,
-      "ipv4": 868,
+      "ipv4": 856,
       "ipv6": 0,
       "regexps": 7
     },
@@ -197,7 +197,7 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "fecfd7be60ef8e745bff30d4710f475077ad7150289fe604e85f543c9ec53ed0",
+      "sha256": "02136c10f9383c310a7b7c9b8e607bebca48ff20025ce1aed740d326a06f5c1b",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
@@ -213,7 +213,7 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
-      "sha256": "47e2a353eef987f5e0c877e11eeb4762dde68e707dae55e8045d464f95db0d30",
+      "sha256": "eb501c75dd886db960339e7da6b601c567cea721b5d806b97c6e1e301fca969a",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "openai-domain": {
@@ -225,7 +225,7 @@
       "url": "https://raw.githubusercontent.com/SukkaW/Surge/master/Source/non_ip/global.conf"
     },
     "voice": {
-      "sha256": "dd3248ce625cb90bfac948baa91b53c078f74142e14aa13695177f2ba2e36f1d",
+      "sha256": "dc02a63459b8ecec042ce70e90a2470424103901cdae97b73cd2ec35e55dddcf",
       "url": "https://openai.com/chatgpt-voice.json"
     }
   },
