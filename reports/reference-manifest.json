@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 201396,
+    "blocks_before_exceptions": 205883,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 213,
     "important_conservatively_lowered": 5,
-    "input": 201665,
+    "input": 206152,
     "omitted": 769,
-    "output": 200684
+    "output": 205171
   },
   "artifacts": {
     "geoip.dat": "e8c61c03e00a15a10fc70a036f2863d2497ce7eff574da49a0cc7e70c55c96c5",
-    "geosite.dat": "98c819e52327f5ea7b4676a2be2765560e8435548670b15a95d5992f142b8d55"
+    "geosite.dat": "8c251071624c6a2a721e56b87544defb749a34423cb6c38b97d4a4a9c53b829b"
   },
   "asn_records": {
     "401518": 4,
@@ -20,13 +20,13 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 200684,
+      "domains": 205171,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
     },
     "pooban-china": {
-      "domains": 6852,
+      "domains": 6851,
       "ipv4": 7976,
       "ipv6": 11756,
       "regexps": 3
@@ -38,7 +38,7 @@
       "regexps": 0
     },
     "pooban-google": {
-      "domains": 1133,
+      "domains": 1136,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 2
@@ -197,7 +197,7 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "9b9e6fd5b6ab321a22b0dd6f55d3b0323ef3471e8b52e1bb858a18833f420202",
+      "sha256": "6f7257925e34c90f40e74b39448a1dbf0fdf0dab8fe7e88371b7a9583d19e72f",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
@@ -205,7 +205,7 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"
     },
     "china-domain": {
-      "sha256": "7504d54047d6aca61bc1bbfe1aaa913636bb5ded80dadb48a035928ea7eab140",
+      "sha256": "0954c4500a9f9addfb311e4c9db1c86a71b20bf3bcda40fce9fc961f12f14d07",
       "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/release/cn.txt"
     },
     "country": {
@@ -213,7 +213,7 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
-      "sha256": "eb501c75dd886db960339e7da6b601c567cea721b5d806b97c6e1e301fca969a",
+      "sha256": "6830b1b3b91a794a5d66986e99147a34b85d09129f2a72d0aab1f09a8964828d",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "openai-domain": {
