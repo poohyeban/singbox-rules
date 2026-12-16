@@ -762,6 +762,7 @@ domain:apple.www.letv.com
 domain:applogcdn.com
 domain:applysquare.com
 domain:applysquare.net
+domain:appmiaoda.com
 domain:appracle.com
 domain:appsimg.com
 domain:appvipshop.com
@@ -4175,6 +4176,7 @@ domain:mnc007.mcc460.pub.3gppnetwork.org
 domain:mnc011.mcc460.pub.3gppnetwork.org
 domain:mnc015.mcc460.pub.3gppnetwork.org
 domain:mndqlib.net
+domain:moark.com
 domain:mob.com
 domain:mobads-logs.baidu.com
 domain:mobads-pre-config.cdn.bcebos.com
@@ -5243,6 +5245,7 @@ domain:t1tms.com
 domain:t1y5.com
 domain:t8tms.com
 domain:t9tms.com
+domain:tabbit.com
 domain:tacool.com
 domain:tadu.com
 domain:taichuan.com
