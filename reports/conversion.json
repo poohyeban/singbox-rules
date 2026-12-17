@@ -3,7 +3,7 @@
   "categories": {
     "pooban-adguard": {
       "counts": {
-        "domains": 205676,
+        "domains": 205708,
         "ipv4": 0,
         "ipv6": 0,
         "regexps": 0
@@ -11,11 +11,11 @@
       "outputs": {
         "pooban-adguard": {
           "domain": 1,
-          "domain_suffix": 205675
+          "domain_suffix": 205707
         },
         "pooban-adguard-domain": {
           "domain": 1,
-          "domain_suffix": 205675
+          "domain_suffix": 205707
         }
       },
       "regexps_copied_verbatim": []
