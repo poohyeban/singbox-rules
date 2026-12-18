@@ -3,7 +3,7 @@
   "categories": {
     "pooban-adguard": {
       "counts": {
-        "domains": 206098,
+        "domains": 206420,
         "ipv4": 0,
         "ipv6": 0,
         "regexps": 0
@@ -11,11 +11,11 @@
       "outputs": {
         "pooban-adguard": {
           "domain": 1,
-          "domain_suffix": 206097
+          "domain_suffix": 206419
         },
         "pooban-adguard-domain": {
           "domain": 1,
-          "domain_suffix": 206097
+          "domain_suffix": 206419
         }
       },
       "regexps_copied_verbatim": []
@@ -161,7 +161,7 @@
     }
   },
   "failure_policy": "Unknown syntax, altered inventory, engine errors, unexpected shrink or reference drift stop publication",
-  "inherited_adguard_diagnostics": 769,
+  "inherited_adguard_diagnostics": 770,
   "mapping": {
     "domain": "domain_suffix",
     "full": "domain",

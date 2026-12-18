@@ -2641,6 +2641,10 @@
   },
   {
     "reason": "exception-overlap-or-not-provably-disjoint",
+    "rule": "regexp:\\-inapps\\.appsflyersdk\\.com$"
+  },
+  {
+    "reason": "exception-overlap-or-not-provably-disjoint",
     "rule": "regexp:\\-logging\\.nextmedia\\.com$"
   },
   {
