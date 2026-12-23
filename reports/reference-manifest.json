@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 208567,
+    "blocks_before_exceptions": 208632,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 213,
     "important_conservatively_lowered": 5,
-    "input": 208836,
+    "input": 208901,
     "omitted": 770,
-    "output": 207854
+    "output": 207919
   },
   "artifacts": {
     "geoip.dat": "7e34e3726546322337b3d98941011e7b4de051f443e7f27eed2e06382e9748d7",
-    "geosite.dat": "1169870d7414b9139b3c851ffb4b6bab947f2507af6a9f69fe6f09e9f46d5430"
+    "geosite.dat": "861f3a856b5b770a75ccff25b4c1ae2ba6264c2f7cdc782c2ff098d800268d58"
   },
   "asn_records": {
     "401518": 4,
@@ -20,7 +20,7 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 207854,
+      "domains": 207919,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
@@ -197,7 +197,7 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "6af2b789b371aefaa3c6331889373e77cf34006fb74dd36a73d457af5eb512a7",
+      "sha256": "9b68cd95acdb0e8844065cc68a3f54f5a6440c6dc7c15aec6f4158406d1a2d9b",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
