@@ -21,10 +21,9 @@ domain:advertiserscommunity.com
 domain:adwords-community.com
 domain:adwords.com
 domain:adwordsexpress.com
+domain:ai.dev
+domain:ai.google.dev
 domain:ai.studio
-domain:aicode.googleapis.com
-domain:aida.googleapis.com
-domain:aisandbox-pa.googleapis.com
 domain:aistudio.google.com
 domain:analytics-alv.google.com
 domain:android
@@ -220,13 +219,11 @@ domain:g.page
 domain:gateway.dev
 domain:gbiz
 domain:gcr.io
-domain:geller-pa.googleapis.com
 domain:gemini.google
 domain:gemini.google.com
 domain:gemini.gstatic.com
 domain:gemma.ai
 domain:generativeai.google
-domain:generativelanguage.googleapis.com
 domain:gerritcodereview.com
 domain:get.app
 domain:get.dev
@@ -563,7 +560,6 @@ domain:keytransparency.foo
 domain:keytransparency.org
 domain:labs.google
 domain:labs.google.com
-domain:labstailwind.pa.googleapis.com
 domain:lanternal.com
 domain:like.com
 domain:madewithcode.com
@@ -625,7 +621,6 @@ domain:polymer-project.org
 domain:polymerproject.org
 domain:postini.com
 domain:privacysandbox.com
-domain:proactivebackend-pa.googleapis.com
 domain:projectara.com
 domain:projectbaseline.com
 domain:pub.dev
@@ -636,7 +631,6 @@ domain:quiksee.com
 domain:registry.google
 domain:revolv.com
 domain:ridepenguin.com
-domain:robinfrontend-pa.googleapis.com
 domain:run.app
 domain:savethedate.foo
 domain:saynow.com
@@ -891,13 +885,17 @@ full:2mdn-cn.net
 full:2mdn.net
 full:admob-cn.com
 full:adservice.google.com
-full:ai.google.dev
 full:aicode.clients.google.com
 full:aicode.clients6.google.com
+full:aicode.googleapis.com
+full:aida.googleapis.com
+full:aisandbox-pa.googleapis.com
 full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
 full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
+full:alkalimakersuiteapplets.pa.clients.google.com
+full:alkalimakersuiteapplets.pa.clients6.google.com
 full:alt1-mtalk.google.com
 full:alt2-mtalk.google.com
 full:alt3-mtalk.google.com
@@ -972,8 +970,10 @@ full:g0.gstatic.com
 full:g1.gstatic.com
 full:g2.gstatic.com
 full:g3.gstatic.com
+full:geller-pa.googleapis.com
 full:geminiweb-pa.clients.google.com
 full:geminiweb-pa.clients6.google.com
+full:generativelanguage.googleapis.com
 full:gonglchuangl.net
 full:gongyichuangyi.net
 full:google-analytics-cn.com
@@ -1001,6 +1001,7 @@ full:gstaticadssl.l.google.com
 full:gtm.oasisfeng.com
 full:i.pki.goog
 full:imasdk.googleapis.com
+full:labstailwind.pa.googleapis.com
 full:mtalk-dev.google.com
 full:mtalk-staging.google.com
 full:mtalk.google.com
@@ -1014,6 +1015,7 @@ full:performanceparameters.googleapis.com
 full:pki-goog.l.google.com
 full:pki.google.com
 full:preprod-publicca.googleapis.com
+full:proactivebackend-pa.googleapis.com
 full:prod-controlbe.floonet.goog
 full:prod-databe.floonet.goog
 full:prod.databe.floonet.goog
@@ -1033,6 +1035,7 @@ full:redirector.gvt1.com
 full:redirector.offline-maps.gvt1.com
 full:redirector.snap.gvt1.com
 full:redirector.xn--ngstr-lra8j.com
+full:robinfrontend-pa.googleapis.com
 full:safebrowsing-cache.google.com
 full:safebrowsing.googleapis.com
 full:scholar.google.ae

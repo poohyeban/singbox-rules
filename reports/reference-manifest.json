@@ -1,18 +1,18 @@
 {
   "adguard": {
     "badfilter": 5,
-    "blocks_before_exceptions": 208633,
+    "blocks_before_exceptions": 208943,
     "disabled": 1,
     "exception_envelopes": 11,
     "exceptions": 213,
     "important_conservatively_lowered": 5,
-    "input": 208902,
+    "input": 209212,
     "omitted": 770,
-    "output": 207920
+    "output": 208230
   },
   "artifacts": {
     "geoip.dat": "7e34e3726546322337b3d98941011e7b4de051f443e7f27eed2e06382e9748d7",
-    "geosite.dat": "ddf8a00166504eb1c13b0401bfec93f1f8c14f517a87961ce72cf6c15933d0ec"
+    "geosite.dat": "3c31cc2459c23e07ec5595932961ee7a06f8cbb48436a017e77fa4aba941f58c"
   },
   "asn_records": {
     "401518": 4,
@@ -20,7 +20,7 @@
   },
   "counts": {
     "pooban-adguard": {
-      "domains": 207920,
+      "domains": 208230,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 0
@@ -38,7 +38,7 @@
       "regexps": 0
     },
     "pooban-google": {
-      "domains": 1136,
+      "domains": 1139,
       "ipv4": 0,
       "ipv6": 0,
       "regexps": 2
@@ -197,7 +197,7 @@
   },
   "sources": {
     "adguard": {
-      "sha256": "ef32ffb6ceacab7082804646066f23d017b204edfb3162a215fbcfbe6a119c05",
+      "sha256": "f9d8067b57759d4b938b73777bfe1822649372447226a463c71ddd59c2d46019",
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
     },
     "asn": {
@@ -213,7 +213,7 @@
       "url": "https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb"
     },
     "google-domain": {
-      "sha256": "dfc48a8ad5ef1a6640b309e4afa8b86ad8000e2d037162229da4a0af16d91ff7",
+      "sha256": "43a94268530b95cdfeb301d6a134641a6cb65836b201a2a79e3b343aa85108e9",
       "url": "https://codeload.github.com/v2fly/domain-list-community/zip/refs/heads/master"
     },
     "openai-domain": {
