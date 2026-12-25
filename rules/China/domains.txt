@@ -2561,6 +2561,7 @@ domain:geekpark.net
 domain:geektool.top
 domain:geely.com
 domain:geetest.com
+domain:geevisit.com
 domain:gei6.com
 domain:geilicdn.com
 domain:gelaiyun.net
@@ -2647,6 +2648,7 @@ domain:growingio.com
 domain:grzq.com
 domain:gsadds.com
 domain:gseen.com
+domain:gsensebot.com
 domain:gslbdns.com
 domain:gslbdns.net
 domain:gszq.com

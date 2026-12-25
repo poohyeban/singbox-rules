@@ -305,10 +305,6 @@
   },
   {
     "reason": "exception-overlap-or-not-provably-disjoint",
-    "rule": "domain:marketing.net.idealo-partner.com"
-  },
-  {
-    "reason": "exception-overlap-or-not-provably-disjoint",
     "rule": "domain:metaffiliation.com"
   },
   {
@@ -2202,6 +2198,10 @@
   {
     "reason": "exception-overlap-or-not-provably-disjoint",
     "rule": "regexp:(?:^|\\.)staging\\-.*\\.ispot\\.tv$"
+  },
+  {
+    "reason": "exception-overlap-or-not-provably-disjoint",
+    "rule": "regexp:(?:^|\\.)stamye\\.tech"
   },
   {
     "reason": "exception-overlap-or-not-provably-disjoint",
